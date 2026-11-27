@@ -86,6 +86,7 @@ import laBase21 from "@/assets/la-base-21.jpg"
 import laBase22 from "@/assets/la-base-22.jpg"
 import laBase23 from "@/assets/la-base-23.jpg"
 import laBase24 from "@/assets/la-base-24.jpg"
+import laBase25 from "@/assets/la-base-25.jpg"
 import laughsBistrotDuClocherImg from "@/assets/laughs-bistrot-du-clocher.jpeg"
 import NewsPaper from "@/assets/newspaper.jpeg"
 import nympheas1 from "@/assets/nympheas-01.jpeg"
@@ -117,6 +118,8 @@ import shadyBuzzBistrotDuClocherImg from "@/assets/shadyBuzzBistrotDuClocher.jpe
 import ucial01 from "@/assets/ucial-01.jpeg"
 import ucial02 from "@/assets/ucial-02.jpeg"
 import ucial03 from "@/assets/ucial-03.jpeg"
+import uciaal01 from "@/assets/UCIAL-Gaillon-1.jpg"
+import uciaal02 from "@/assets/UCIAL-Gaillon-2.jpg"
 import { defineStore } from "pinia"
 
 function slugify(text) {
@@ -607,16 +610,36 @@ export const usePicturesStore = defineStore("pictures", {
         subtitle4:
           "Rendez-vous semaine prochaine pour la troisième de novembre.",
       },
+        {
+          title: "Soirée quiz 24 à La Base à Vernon",
+          images: [laBase24],
+          published: new Date("2026-11-19T03:23:00"),
+          subtitle1: "Victoire des Dexter.",
+          subtitle2: "Ils prennent la tête définitivement sur ce mois de novembre",
+          subtitle3:
+            "Le classement se trouve <a href='https://docs.google.com/spreadsheets/d/14VdKoYo8QVs8AbKn3Re8vgZtiNUVsTmD3ZxhdEIPi7w/edit?gid=0#gid=0' target='_blank' rel='noopener noreferrer'>ici</a>.",
+          subtitle4:
+            "Rendez-vous semaine prochaine.",
+        },
       {
-        title: "Soirée quiz 24 à La Base à Vernon",
-        images: [laBase24],
-        published: new Date("2026-11-19T03:23:00"),
+        title: "Soirée quiz 25 à La Base à Vernon",
+        images: [laBase25],
+        published: new Date("2026-11-26T03:23:00"),
         subtitle1: "Victoire des Dexter.",
-        subtitle2: "Ils continuent leur envolée en tête du classement",
+        subtitle2: "Ils remportent le classement de novembre",
         subtitle3:
           "Le classement se trouve <a href='https://docs.google.com/spreadsheets/d/14VdKoYo8QVs8AbKn3Re8vgZtiNUVsTmD3ZxhdEIPi7w/edit?gid=0#gid=0' target='_blank' rel='noopener noreferrer'>ici</a>.",
         subtitle4:
-          "Rendez-vous semaine prochaine pour la dernière de novembre.",
+          "Rendez-vous semaine prochaine.",
+      },
+      {
+        title: "Soirée quiz à Gaillon",
+        images: [uciaal01, uciaal02],
+        published: new Date("2026-11-25T03:23:00"),
+        subtitle1:
+          "C'était la fête pour ce rassemblement des commerçants de l'UCIAL de Gaillon et ses alentours.",
+        subtitle2:
+          "De l'humour, de la convivialité, de la raclette, de la mauvaise foi : tout le cocktail explosif qu'on aime pour passer un bon moment finalement 😊",
       },
     ],
   }),
