@@ -87,6 +87,7 @@ import laBase22 from "@/assets/la-base-22.jpg"
 import laBase23 from "@/assets/la-base-23.jpg"
 import laBase24 from "@/assets/la-base-24.jpg"
 import laBase25 from "@/assets/la-base-25.jpg"
+import laBase26 from "@/assets/la-base-26.jpg"
 import laughsBistrotDuClocherImg from "@/assets/laughs-bistrot-du-clocher.jpeg"
 import NewsPaper from "@/assets/newspaper.jpeg"
 import nympheas1 from "@/assets/nympheas-01.jpeg"
@@ -640,6 +641,17 @@ export const usePicturesStore = defineStore("pictures", {
           "C'était la fête pour ce rassemblement des commerçants de l'UCIAL de Gaillon et ses alentours.",
         subtitle2:
           "De l'humour, de la convivialité, de la raclette, de la mauvaise foi : tout le cocktail explosif qu'on aime pour passer un bon moment finalement 😊",
+      },
+      {
+        title: "Soirée quiz 26 à La Base à Vernon",
+        images: [laBase26],
+        published: new Date("2026-12-03T03:23:00"),
+        subtitle1: "Victoire des de la Dream TEAM",
+        subtitle2: "Pour la première fois, ils remportent le quiz du jeudi soir.",
+        subtitle3:
+          "Nul doute que les DEXTER auront à coeru de se venger la semaine prochaine.",
+        subtitle4:
+          "Rendez-vous semaine prochaine.",
       },
     ],
   }),
