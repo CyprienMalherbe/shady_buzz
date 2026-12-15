@@ -6,7 +6,7 @@ import img2 from '@/assets/apeiv-kermesse-02.jpg'
 import img1 from '@/assets/bapteme-tom-02.jpg'
 import img3 from '@/assets/Guiseniers-02.jpeg'
 import img4 from '@/assets/guitrancourt-02.jpg'
-import img5 from '@/assets/la-base-03-1.jpeg'
+import img5 from '@/assets/seminaire-CAF-1.jpg'
 import img7 from '@/assets/nympheas-02.jpeg'
 import img6 from '@/assets/pokemon-2026-04.jpg'
 import img8 from '@/assets/seniors-01.jpeg'
@@ -34,7 +34,7 @@ const closeZoom = () => {
   <div class="container">
     <h1 class="title">Mes prestations</h1>
     <p class="subtitle">
-      Je me déplace dans l’Eure et ses environs (selon la distance à parcourir).
+      Je me déplace dans l’Eure et ses environs.
       Si vous vous demandez si une intervention est possible chez vous, n’hésitez pas à
       <router-link to="/contact" class="contact-link">me contacter</router-link>
       afin que nous en discutions 😊.
@@ -43,11 +43,11 @@ const closeZoom = () => {
     <p class="subtitle">
       J’anime des jeux (quiz, blindtests, jeux avec ardoises, jeux visuels) aussi bien à domicile que dans des salles privatisées
       (anniversaires, EVG / EVJF, mariages, bars…), mais également dans tout type d'établissement
-      (entreprises, écoles, EHPAD…).
+      (entreprises, écoles, EHPAD…). Je peux également assurer une prestation musicale dans la foulée de l'animation si nécessaire.
     </p>
 
     <p class="subtitle">
-      Je dispose d’un matériel sonore adapté à des groupes d’environ 100 personnes
+      Je dispose d’un matériel sonore adapté à un groupe d’environ 150 personnes maximum
       dans une salle des fêtes. Au-delà, cela devient techniquement plus complexe.
     </p>
 

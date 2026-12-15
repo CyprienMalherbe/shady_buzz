@@ -121,6 +121,8 @@ import ucial02 from "@/assets/ucial-02.jpeg"
 import ucial03 from "@/assets/ucial-03.jpeg"
 import uciaal01 from "@/assets/UCIAL-Gaillon-1.jpg"
 import uciaal02 from "@/assets/UCIAL-Gaillon-2.jpg"
+import seminaireCAF01 from "@/assets/seminaire-CAF-1.jpg"
+import seminaireCAF02 from "@/assets/seminaire-CAF-2.jpg"
 import { defineStore } from "pinia"
 
 function slugify(text) {
@@ -652,6 +654,15 @@ export const usePicturesStore = defineStore("pictures", {
           "Nul doute que les DEXTER auront à coeru de se venger la semaine prochaine.",
         subtitle4:
           "Rendez-vous semaine prochaine.",
+      },
+      {
+        title: "Après-midi séminaire à la CAF d'Évreux",
+        images: [seminaireCAF02, seminaireCAF01],
+        published: new Date("2026-12-15T03:23:00"),
+        subtitle1: "Un plaisir cette petite partie de rigolade.",
+        subtitle2: "Félicitations à l'équipe 'Les Fayots' qui a su être experte en la matière aujourd'hui 😊.",
+        subtitle3:
+          "Vivement la prochaine.",
       },
     ],
   }),
