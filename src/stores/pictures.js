@@ -88,6 +88,7 @@ import laBase23 from "@/assets/la-base-23.jpg"
 import laBase24 from "@/assets/la-base-24.jpg"
 import laBase25 from "@/assets/la-base-25.jpg"
 import laBase26 from "@/assets/la-base-26.jpg"
+import laBase27 from "@/assets/la-base-27.jpg"
 import laughsBistrotDuClocherImg from "@/assets/laughs-bistrot-du-clocher.jpeg"
 import NewsPaper from "@/assets/newspaper.jpeg"
 import nympheas1 from "@/assets/nympheas-01.jpeg"
@@ -648,10 +649,10 @@ export const usePicturesStore = defineStore("pictures", {
         title: "Soirée quiz 26 à La Base à Vernon",
         images: [laBase26],
         published: new Date("2026-12-03T03:23:00"),
-        subtitle1: "Victoire des de la Dream TEAM",
+        subtitle1: "Victoire de la DREAM TEAM",
         subtitle2: "Pour la première fois, ils remportent le quiz du jeudi soir.",
         subtitle3:
-          "Nul doute que les DEXTER auront à coeru de se venger la semaine prochaine.",
+          "Nul doute que les DEXTER auront à coeur de se venger la semaine prochaine.",
         subtitle4:
           "Rendez-vous semaine prochaine.",
       },
@@ -663,6 +664,17 @@ export const usePicturesStore = defineStore("pictures", {
         subtitle2: "Félicitations à l'équipe 'Les Fayots' qui a su être experte en la matière aujourd'hui 😊.",
         subtitle3:
           "Vivement la prochaine.",
+      },
+      {
+        title: "Soirée quiz 27 à La Base à Vernon",
+        images: [laBase27],
+        published: new Date("2026-12-17T03:23:00"),
+        subtitle1: "Victoire des Mathis-Fion pour cette dernière de l'année.",
+        subtitle2: "Pour la première fois, ils remportent le quiz du jeudi soir.",
+        subtitle3:
+          "On aura apprécié la magnifique baleine blanche.",
+        subtitle4:
+          "Merci à tous pour l'ambiance, et à l'année prochaine le 7 janvier à 20h !",
       },
     ],
   }),
